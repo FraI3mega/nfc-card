@@ -15,3 +15,5 @@ The NFC chip allows for storing data on it, which can be written witha smartphon
 ![Image showcasin the back of the pcb](assets/back.png)
 
 ## BOM
+
+When ordering with PCBA from JLCPCB it costs $17.02 (excluding taxes,customs and delivery)
