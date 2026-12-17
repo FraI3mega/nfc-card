@@ -76,24 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "clearance|126130000|64100000|9f43aaa0-43bf-4875-b0d7-e24e1a3d039c|c9c5e2ed-e458-4931-b8a5-d7b64e1b6657",
-          ""
-        ],
-        [
-          "clearance|138440000|58912500|0cb59701-94d9-4643-9b5c-14da6a91f053|3e401a05-3171-490f-abe3-41387ae7635f",
-          ""
-        ],
-        [
-          "clearance|144667500|79500000|30886796-8d64-47dc-920c-5d076de1cf77|fbb2c1b7-57f9-491b-a41f-6e58881f084d",
-          ""
-        ],
-        [
-          "clearance|165645000|60210000|6e7dabcc-9f71-4565-9bcd-99f8330faaca|7a646759-1a49-40fa-b7eb-10d37f314325",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -179,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
